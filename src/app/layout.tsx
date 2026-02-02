@@ -32,9 +32,9 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
       <ReactQueryProvider>
-          <Navbar />
+          {/* <Navbar /> */}
           {children}
-          <Footer/>
+          {/* <Footer/> */}
         </ReactQueryProvider>
       </body>
     </html>
