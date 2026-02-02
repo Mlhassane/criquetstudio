@@ -623,21 +623,8 @@
 
 export default function PaymentRequired() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-black text-white px-6">
-      <div className="max-w-xl text-center border border-white/10 rounded-2xl p-10 bg-zinc-900">
-        <h1 className="text-4xl font-extrabold mb-4 text-red-500">
-          Site temporairement indisponible
-        </h1>
+    <div className="min-h-screen flex items-center justify-center bg-white text-white px-6">
 
-        <p className="text-zinc-300 mb-6 leading-relaxed">
-          Ce site est actuellement suspendu pour des raisons administratives.
-          <br />
-          Merci de contacter le prestataire pour rétablir l’accès.
-        </p>
-
-        <div className="text-sm text-zinc-500">
-          © {new Date().getFullYear()} — Tous droits réservés
-        </div>
       </div>
     </div>
   )
